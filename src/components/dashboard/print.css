@@ -1,0 +1,23 @@
+@media print {
+  body > *:not(.print-area) {
+    display: none !important;
+  }
+  .print-area {
+    display: block !important;
+  }
+  .print-area table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+  }
+  .print-area th,
+  .print-area td {
+    border: 1px solid #ccc;
+    padding: 4px 8px;
+    text-align: left;
+  }
+  .print-area th {
+    background: #f0f0f0;
+    font-weight: 600;
+  }
+}
